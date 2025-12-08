@@ -1,0 +1,100 @@
+Build a production-ready portfolio web app using **Next.js (App Router)** + **TypeScript**. This project must be complete, clean, and runnable with `npm install` → `npm run dev`. Follow the requirements exactly.
+
+1) PROJECT IDENTITY (use these exact strings)
+- Name: **Ankit Sharma**
+- Age: `<your-age>`        <-- leave this placeholder
+- College: **Arcade Business College**
+- Certificates (list exactly): **Ethical Hacking**, **Oracle AI Foundation**
+- Short bio (use verbatim in hero and About): 
+  "BCA student and Full-Stack developer focused on MERN & TypeScript; E-Cell team lead; open to internships."
+
+2) STACK & TOOLING
+- Next.js (App Router) + TypeScript (strict mode enabled).
+- Tailwind CSS preferred (include full setup). If Tailwind is not used, use CSS Modules and explain choice.
+- Three.js for 3D hero and at least one interactive/animated visual.
+- Page transitions: implement barba.js-style smooth animated transitions. If barba.js cannot be integrated directly with Next.js App Router, implement an equivalent client-side transition system using Framer Motion and explain in comments how to swap to barba.js later.
+- Framer Motion allowed for micro-interactions.
+- Jest or Vitest: include at least one unit test.
+
+3) DESIGN — Gen-Z Dark Rave (must implement)
+- Dark near-black background with neon gradient accents (teal → magenta → purple), glow, and subtle grain.
+- Responsive layout: desktop / tablet / mobile with accessible font sizes and good contrast.
+- Typography: use Google Font (Inter or Poppins).
+- Theme toggle: dark / neon-high-contrast toggle persisted to `localStorage`.
+- Smooth scrolling and polished micro-interactions.
+
+4) STRUCTURE & CONTENT (create routes + pages)
+- Root `/` (Hero + Overview).
+- `/about` (education, college: Arcade Business College, certificates).
+- `/projects` (grid of project cards + animated thumbnails).
+- `/projects/[slug]` dynamic project detail pages (animated 3D/Canvas thumbnail).
+- `/experience` (interactive timeline or neon console).
+- `/skills` (skill radar or interactive chart — implement at least one interactive visualization).
+- `/contact` (validated contact form with `mailto:` fallback and success UI).
+- Footer with `ankit.sharma@example.com` as default mailto.
+
+Include these example projects (use exact titles and realistic descriptions — DO NOT use lorem ipsum):
+  1. Baker Shop — Cake Shop Management (VB + Oracle 10g) — team lead.
+  2. Calculator — JavaScript responsive calculator.
+  3. Chatbot Prototype — Node.js + Express.
+  4. DSA Practice Portal — Java & Algorithms.
+
+5) THREE.JS & PERFORMANCE
+- Add an interactive low-poly neon hero scene (rotating/swaying abstract shape) with mobile fallback to a static SVG/png.
+- Use post-processing bloom/glow (kept lightweight).
+- Lazy-load heavy assets and code-split 3D components.
+
+6) ACCESSIBILITY & SEO
+- Semantic HTML, `alt` attributes, keyboard navigable, ARIA for interactive elements.
+- Basic meta tags, Open Graph placeholders, server-rendered titles/descriptions per page.
+
+7) FUNCTIONAL REQUIREMENTS
+- TypeScript strict (`"strict": true`).
+- Tailwind config if Tailwind used.
+- Theme toggle persisted to `localStorage`.
+- Projects open dynamic route with animated page transition.
+- Certificates open modal with details + download placeholder.
+- "Download Resume" button using `public/assets/resume.pdf` placeholder.
+- Contact form: client-side validation, shows success animation; README explains how to connect to a real backend or Replit form endpoint.
+
+8) UNIQUE FEATURES — implement at least TWO:
+- Neon animated experience timeline or console that animates on scroll.
+- Skill radar (interactive) using Three.js or SVG.
+- Scroll progress minimap with neon accent.
+- Easter egg: keyboard shortcut (e.g., press `R` to toggle rave animation) — accessible and documented.
+
+9) CODE QUALITY & COMMENTS
+- Folder layout: `app/`, `components/`, `lib/`, `styles/`, `public/assets/`.
+- Strongly type components and props. Use React Server Components where appropriate.
+- Add clear TODO comments where user must replace: `<your-age>`, project repo/demo links, certificate images, `ankit.sharma@example.com`.
+- No commented-out legacy code, no filler files, no lorem ipsum.
+
+10) TESTS & SCRIPTS
+- `package.json` scripts: `dev`, `build`, `start`, `lint`, `test`.
+- Include one simple unit test (Jest or Vitest) for a utility or component.
+
+11) README.md (must include)
+- One-line instruction at top: `Replace <your-age> in app/(or index page) to set your age.`
+- Step-by-step: how to edit name/age/college/certs, replace project links and images, run locally, deploy to Replit and Vercel/GitHub Pages.
+- Development checklist:
+  - Replace `<your-age>`.
+  - Add real project repo/demo links.
+  - Add certificate images to `public/assets/certs/`.
+  - Replace default email if desired.
+  - Add resume at `public/assets/resume.pdf`.
+
+12) DELIVERABLES (what to commit)
+- Full Next.js + TypeScript source.
+- `package.json`, `tailwind.config.js` (if Tailwind), `tsconfig.json` strict.
+- `public/assets/` with placeholder images, `resume.pdf`, and certificate badges.
+- README as specified.
+- At least one unit test.
+
+13) STRICT AGENT RULES (must follow)
+- Do not use “lorem ipsum” for visible strings. Use the provided short bio and realistic example project descriptions.
+- Do not add unrelated libraries or heavy boilerplate. Keep the codebase minimal and purposeful.
+- Everything must run out-of-the-box with `npm install` → `npm run dev`.
+- If barba.js cannot be used directly, implement equivalent behavior with Framer Motion and explain substitution via a single inline comment.
+- Stop after producing project files. Do not append extra marketing text.
+
+End of prompt.
