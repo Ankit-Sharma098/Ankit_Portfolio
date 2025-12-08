@@ -26,7 +26,7 @@ export default function Contact() {
                 <div>
                   <h3 className="font-bold mb-1">Email</h3>
                   <a href="mailto:ankit@example.com" className="text-muted-foreground hover:text-primary transition-colors">
-                    ankit@example.com
+                    ankitshr6688@gmail.com
                   </a>
                 </div>
               </CardContent>
@@ -39,7 +39,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Phone</h3>
-                  <p className="text-muted-foreground">+91 98765 43210</p>
+                  <p className="text-muted-foreground">+91 8235849536</p>
                 </div>
               </CardContent>
             </Card>
