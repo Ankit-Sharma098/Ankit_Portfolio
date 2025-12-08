@@ -145,7 +145,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
           
           <div className="flex items-center gap-6">
-            <a href="mailto:ankit.sharma@example.com" className="text-muted-foreground hover:text-primary transition-colors">
+            <a href="mailto:ankitshr6688@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
               <Mail size={20} />
             </a>
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">

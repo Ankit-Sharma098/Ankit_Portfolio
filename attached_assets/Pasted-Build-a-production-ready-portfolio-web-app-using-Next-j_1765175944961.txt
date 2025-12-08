@@ -2,7 +2,7 @@ Build a production-ready portfolio web app using **Next.js (App Router)** + **Ty
 
 1) PROJECT IDENTITY (use these exact strings)
 - Name: **Ankit Sharma**
-- Age: `<your-age>`        <-- leave this placeholder
+- Age: `21`        <-- leave this placeholder
 - College: **Arcade Business College**
 - Certificates (list exactly): **Ethical Hacking**, **Oracle AI Foundation**
 - Short bio (use verbatim in hero and About): 
@@ -31,7 +31,7 @@ Build a production-ready portfolio web app using **Next.js (App Router)** + **Ty
 - `/experience` (interactive timeline or neon console).
 - `/skills` (skill radar or interactive chart — implement at least one interactive visualization).
 - `/contact` (validated contact form with `mailto:` fallback and success UI).
-- Footer with `ankit.sharma@example.com` as default mailto.
+- Footer with `ankitshr6688@gmail.com` as default mailto.
 
 Include these example projects (use exact titles and realistic descriptions — DO NOT use lorem ipsum):
   1. Baker Shop — Cake Shop Management (VB + Oracle 10g) — team lead.

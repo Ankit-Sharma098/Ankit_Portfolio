@@ -2,8 +2,10 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { GraduationCap, Award, MapPin } from "lucide-react";
+import { useState } from "react";
 
 export default function About() {
+  const [imageError, setImageError] = useState(false);
   return (
     <div className="container mx-auto px-6 py-12 md:py-24 max-w-5xl">
       <motion.div
@@ -23,7 +25,7 @@ export default function About() {
             </p>
             
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I'm <span className="text-secondary font-mono">&lt;20&gt;</span> years old (replace placeholder) and currently serving as the E-Cell team lead.
+              I'm <span className="text-secondary font-mono">21</span> years old and currently serving as the E-Cell team lead.
               I specialize in the MERN stack and TypeScript, always looking for opportunities to build impactful solutions.
             </p>
 
@@ -35,8 +37,20 @@ export default function About() {
           
           <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-primary to-secondary rounded-2xl opacity-20 blur-xl animate-pulse" />
-            <div className="relative aspect-square rounded-2xl overflow-hidden border border-white/10 bg-black/50 backdrop-blur-sm flex items-center justify-center">
-              <span className="text-muted-foreground/50">Profile Image Placeholder</span>
+            <div className="relative aspect-square rounded-2xl overflow-hidden border border-white/10 bg-black/50 backdrop-blur-sm">
+              {!imageError ? (
+                <img 
+                  src="/assets/profile-photo.jpg" 
+                  alt="Ankit Sharma" 
+                  className="w-full h-full object-cover"
+                  onError={() => setImageError(true)}
+                  onLoad={() => setImageError(false)}
+                />
+              ) : (
+                <div className="w-full h-full flex items-center justify-center text-muted-foreground/50">
+                  <span>Profile Image</span>
+                </div>
+              )}
             </div>
           </div>
         </section>

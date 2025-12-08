@@ -38,7 +38,7 @@ export default function Home() {
               </Button>
             </Link>
             
-            <a href="/assets/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a href="/assets/resume.pdf" download="Ankit-Sharma-Resume.pdf" target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="rounded-full px-8 text-lg h-12 border-primary/50 hover:bg-primary/10 hover:text-primary transition-all duration-300">
                 Download Resume <Download className="ml-2 w-5 h-5" />
               </Button>

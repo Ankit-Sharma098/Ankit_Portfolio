@@ -35,7 +35,7 @@ export default function Contact() {
     setIsSubmitted(true);
     
     // Mailto fallback
-    window.location.href = `mailto:ankit.sharma@example.com?subject=Contact from ${values.name}&body=${values.message}`;
+    window.location.href = `mailto:ankitshr6688@gmail.com?subject=Contact from ${values.name}&body=${values.message}`;
   }
 
   return (
@@ -60,8 +60,8 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-bold">Email Me</h3>
-                <a href="mailto:ankit.sharma@example.com" className="text-muted-foreground hover:text-primary transition-colors">
-                  ankit.sharma@example.com
+                <a href="mailto:ankitshr6688@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                  ankitshr6688@gmail.com
                 </a>
               </div>
             </CardContent>
